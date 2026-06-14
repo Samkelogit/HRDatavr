@@ -1,5 +1,5 @@
-# HRDataset
-Project Overview
+# HR Dataset
+# Project Overview
 This project performs a deep-dive analysis into a comprehensive Human Resources dataset containing 311 records of employee data. The goal is to uncover insights regarding salary distribution, recruitment effectiveness, and factors influencing employee satisfaction and turnover.
 
 By utilizing intermediate and advanced SQL techniques, this repository demonstrates how to transform raw, unstructured data into actionable business intelligence.
